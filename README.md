@@ -18,7 +18,7 @@ A Django-based backend credit approval system that processes customer and loan d
 
 ```bash
 # Clone the repository
-git clone 
+git clone https://github.com/Apurav-sharma/Backend_alemeno.git
 cd <repo-name>
 
 # Build and start all services
