@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Django
+db.sqlite3
+*.log
+
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files from assignment
+assignment_text.txt
+data_exploration.txt
+extract_pdf.py
+explore_data.py
+build_output.log
+entrypoint.sh
+
+# Docker volumes
+postgres_data/
